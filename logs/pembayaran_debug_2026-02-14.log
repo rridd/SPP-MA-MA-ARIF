@@ -1,0 +1,20 @@
+=== POST DATA ===
+ID Siswa: 6
+ID Tahun: 3
+Mode: single
+Bulan: Agustus
+Jumlah: 75,000
+ID User Login: 2
+Nama TA: 2025-2026
+Bulan: Agustus
+Jumlah: 75000
+Query INSERT: INSERT INTO pembayaran 
+                        (id_siswa, id_tahun, tahun_ajaran, bulan, jumlah_bayar, metode, status, tanggal, approved_by, approved_at) 
+                        VALUES 
+                        ('6', '3', '2025-2026', 'Agustus', '75000', 'CASH', 'LUNAS', '2026-02-14 07:04:00', '2', '2026-02-14 07:04:00')
+BERHASIL! ID: 2
+Verifikasi - Status: LUNAS
+Verifikasi - Metode: 
+Verifikasi - Bulan: Agustus
+=========================
+
