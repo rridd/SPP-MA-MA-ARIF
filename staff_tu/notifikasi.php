@@ -244,7 +244,7 @@ $isLaporan   = in_array($current_page, ['rekapitulasi.php']);
     /* ── STATS ── */
     .stats-row {
       display: grid;
-      grid-template-columns: repeat(2, 1fr); /* selalu 2 kolom berdampingan */
+      grid-template-columns: repeat(2, 1fr);
       gap: 14px;
       margin-bottom: 22px;
     }
@@ -257,7 +257,6 @@ $isLaporan   = in_array($current_page, ['rekapitulasi.php']);
     .st-val { font-size: 1.38rem; font-weight: 700; color: var(--primary); line-height: 1; margin-bottom: 3px; }
     .st-lbl { font-size: .74rem; color: var(--text-muted); font-weight: 500; }
 
-    /* Responsif untuk HP sangat kecil */
     @media (max-width: 400px) {
       .stat-card { padding: 12px 10px; gap: 9px; }
       .st-icon { width: 36px; height: 36px; font-size: 1rem; }
@@ -314,7 +313,8 @@ $isLaporan   = in_array($current_page, ['rekapitulasi.php']);
     <i class="bi bi-list hd-toggle" id="toggleSidebar"></i>
   </div>
   <div class="hd-right">
-    <a class="hd-notif-btn" href="notifikasi.php" title="Notifikasi">
+    <!-- Bell → pages-error-404.php tanpa badge -->
+    <a class="hd-notif-btn" href="pages-error-404.php" title="Notifikasi">
       <i class="bi bi-bell"></i>
     </a>
     <div class="dropdown">
